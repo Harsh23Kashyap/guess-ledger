@@ -1,0 +1,45 @@
+{
+  "source": "Kuo, Romanosky, Cranor, SOUPS2006",
+  "rounding_assumption": "nearest whole percent; lower inclusive, upper exclusive",
+  "control": {
+    "n": 146,
+    "printed_percent": 11,
+    "compatible_success_counts": [
+      16
+    ],
+    "nominal_dictionary_entries": 1200000
+  },
+  "mnemonic": {
+    "n": 144,
+    "printed_percent": 4,
+    "compatible_success_counts": [
+      6
+    ],
+    "nominal_dictionary_entries": 400000
+  },
+  "comparisons": [
+    {
+      "hypothetical_common_distinct_guess_budget": 400000,
+      "lower_difference": -0.06792237442922375,
+      "upper_difference": 0.041666666666666664,
+      "lower_fraction": "-119/1752",
+      "upper_fraction": "1/24",
+      "zero_in_interval": true
+    },
+    {
+      "hypothetical_common_distinct_guess_budget": 1200000,
+      "lower_difference": -0.06792237442922375,
+      "upper_difference": 0.8904109589041096,
+      "lower_fraction": "-119/1752",
+      "upper_fraction": "65/73",
+      "zero_in_interval": true
+    }
+  ],
+  "actual_equal_guess_measurement": false,
+  "limitations": [
+    "Published dictionary entries do not establish distinct guesses after permutations.",
+    "Intervals require a hypothetical nested guess ordering and endpoint interpretation.",
+    "Different survey groups; no causal treatment effect or population conclusion.",
+    "65% phrase search availability is not observed attack success."
+  ]
+}
